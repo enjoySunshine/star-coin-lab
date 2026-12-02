@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="470" viewBox="0 0 520 470"
+     font-family="Inter, 'Helvetica Neue', Arial, 'DejaVu Sans', 'Noto Sans', sans-serif"
+     text-rendering="optimizeLegibility" shape-rendering="geometricPrecision">
+  <rect x="0" y="0" width="520" height="470" fill="#ffffff"/>
+  <g transform="translate(260,254.5475) scale(14)">
+    <!-- Stroke widths are expressed in coordinate units (px / 14), so they
+         render at the intended pixel width in every SVG renderer. -->
+    <!-- 1. equal-area circle: stroke only, center (0,0), r = 8.7404 -->
+    <circle cx="0.0000" cy="0.0000" r="8.7404" fill="none"
+            stroke="#16181d" stroke-width="0.1286"/>
+    <!-- 2. star seal: solid fill, ten four-decimal vertices, closed at top tip -->
+    <path d="M 0.0000,-14.6217 L 3.2828,-4.5184 L 13.9061,-4.5184 L 5.3117,1.7259 L 8.5944,11.8292 L 0.0000,5.5850 L -8.5944,11.8292 L -5.3117,1.7259 L -13.9061,-4.5184 L -3.2828,-4.5184 Z"
+          fill="#d23b2f" stroke="#9c2418" stroke-width="0.1071"
+          stroke-linejoin="miter" stroke-miterlimit="6"/>
+    <!-- 3. thin marker line on y = -4.5184 through all four aligned corners -->
+    <line x1="-13.9061" y1="-4.5184" x2="13.9061" y2="-4.5184"
+          stroke="#1f2937" stroke-width="0.0929"/>
+    <!-- 4. hollow marker at the circle's top point (0.0000,-8.7404) -->
+    <circle cx="0.0000" cy="-8.7404" r="0.42"
+            fill="#ffffff" stroke="#16181d" stroke-width="0.1214"/>
+  </g>
+  <!-- annotation beside the top tip -->
+  <text x="278.00" y="49.84"
+        font-size="19" font-weight="500" fill="#16181d"
+        dominant-baseline="central">-14.6217</text>
+</svg>
